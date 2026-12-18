@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b2b">
+<meta name="description" content="أثَر - منصة تساعد الناس على العثور على المفقودات وإعادة الأشياء إلى أصحابها.">
+<title>أثَر | ما فُقد قد يعود</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#102b2b;--dark2:#1b4540;--green:#23796b;--green2:#2e9480;--mint:#dff3eb;--gold:#d8ae68;--cream:#f8f7f2;--white:#fff;--text:#1d302e;--muted:#71817d;--border:#e5eae6;--danger:#b83b3b;--shadow:0 18px 55px rgba(16,43,43,.09);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Alexandria","IBM Plex Sans Arabic",sans-serif;background:var(--cream);color:var(--text);line-height:1.8}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(216,174,104,.65);outline-offset:3px}.container{width:min(1120px,calc(100% - 30px));margin:auto}
+.site-header{background:rgba(248,247,242,.96);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px;color:var(--dark);text-decoration:none}.brand-mark{width:43px;height:43px;display:grid;place-items:center;border-radius:14px;color:var(--gold);background:var(--dark);font-size:24px;font-weight:800}.brand-name{font-size:23px;font-weight:800;display:block;line-height:1.4}.brand-sub{display:block;color:var(--muted);font-size:10px}.nav-actions{display:flex;gap:8px}.nav-btn{border:1px solid var(--border);border-radius:12px;background:#fff;color:var(--dark);padding:9px 13px;font-size:11px;font-weight:700}
+.hero{background:radial-gradient(circle at 15% 20%,rgba(216,174,104,.17),transparent 30%),linear-gradient(125deg,var(--dark),var(--dark2));color:white;overflow:hidden}.hero-inner{min-height:450px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px;padding:50px 0}.eyebrow{color:var(--gold);font-size:12px;font-weight:700;display:flex;align-items:center;gap:9px}.eyebrow:before{content:"";width:25px;height:2px;background:var(--gold)}h1{font-size:clamp(34px,5vw,56px);line-height:1.35;margin:15px 0;font-weight:800}.hero h1 span{color:var(--gold)}.hero-description{color:#d0dfd9;font-size:14px;max-width:560px;margin-bottom:25px}.hero-actions{display:flex;flex-wrap:wrap;gap:10px}.btn{border:0;border-radius:13px;padding:12px 18px;font-weight:700;display:inline-flex;justify-content:center;align-items:center;gap:8px;text-decoration:none;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-gold{background:var(--gold);color:#182d29}.btn-outline{border:1px solid rgba(255,255,255,.4);color:white;background:transparent}.btn-green{background:var(--green);color:white}.btn-green:hover{background:var(--green2)}.hero-art{min-height:260px;display:grid;place-items:center}.art-circle{width:225px;height:225px;border:1px solid rgba(216,174,104,.55);border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 25px rgba(255,255,255,.025),0 0 0 52px rgba(255,255,255,.02),0 0 35px rgba(216,174,104,.2)}.art-symbol{width:145px;height:145px;border-radius:43px;transform:rotate(-8deg);background:linear-gradient(145deg,#e5c58f,#bd9250);display:grid;place-items:center;color:var(--dark);font-size:49px;font-weight:800;box-shadow:0 20px 45px rgba(0,0,0,.22)}
+section{padding:58px 0}.section-heading{text-align:center;max-width:650px;margin:0 auto 28px}.section-heading h2{color:var(--dark);font-size:clamp(22px,3vw,29px);margin:8px 0}.section-heading p{color:var(--muted);margin:0;font-size:12px}.choice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.choice-card{text-align:right;width:100%;border:1px solid var(--border);border-radius:var(--radius);background:white;padding:24px;box-shadow:0 8px 30px rgba(16,43,43,.035);transition:.2s}.choice-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.choice-icon{width:50px;height:50px;display:grid;place-items:center;border-radius:16px;font-size:23px;margin-bottom:12px}.found-icon{background:#e2f3e9;color:var(--green)}.lost-icon{background:#fff0df;color:#9a6c28}.choice-card h3{font-size:17px;margin:0 0 6px;color:var(--dark)}.choice-card p{color:var(--muted);font-size:11px;margin:0 0 12px}.text-button{color:var(--green);font-weight:800;font-size:11px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{text-align:center;padding:16px}.step-number{width:40px;height:40px;margin:auto auto 10px;display:grid;place-items:center;border-radius:13px;background:var(--mint);color:var(--green);font-weight:800}.step h3{font-size:13px;color:var(--dark);margin:0 0 4px}.step p{color:var(--muted);font-size:10px;margin:0}.site-footer{background:var(--dark);color:#d0dfd9;padding:25px 0;text-align:center;font-size:11px}.site-footer strong{color:var(--gold)}
+.page{display:none;min-height:calc(100vh - 72px)}.page.active{display:block;animation:pageIn .25s ease}@keyframes pageIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.inner-hero{background:linear-gradient(125deg,var(--dark),var(--dark2));color:white;padding:22px 0 34px}.inner-top{display:flex;align-items:center;justify-content:space-between}.back-btn{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.07);color:white;border-radius:11px;padding:8px 12px;font-size:11px;font-weight:700}.inner-title{padding-top:18px}.inner-title h1{font-size:clamp(26px,4vw,40px);margin:8px 0}.inner-title p{margin:0;color:#d0dfd9;font-size:12px}.page-content{padding:34px 0 58px;background:#f0f4ef}.form-shell{max-width:780px;margin:auto;background:white;border:1px solid var(--border);border-radius:23px;padding:clamp(17px,4vw,32px);box-shadow:var(--shadow)}.form-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:20px}.form-top h2{margin:0;color:var(--dark);font-size:19px}.private-note{font-size:10px;color:var(--green);background:var(--mint);padding:6px 10px;border-radius:20px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{min-width:0}.field.full,.form-section-title{grid-column:1/-1}label{display:block;color:#344944;font-size:11px;font-weight:700;margin-bottom:6px}.required{color:var(--danger)}input,select,textarea{width:100%;border:1px solid #dfe6e1;background:#fcfdfb;color:var(--text);border-radius:12px;padding:11px 12px;outline:none;font-size:11px}input:focus,select:focus,textarea:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(35,121,107,.08);background:white}input::placeholder,textarea::placeholder{color:#a4b0aa;font-size:10px}textarea{min-height:90px;resize:vertical}select:disabled{background:#f1f4f1;color:#9aa7a1}.form-section-title{color:var(--dark);font-size:12px;font-weight:800;padding:10px 13px;background:#f2f7f2;border-right:3px solid var(--gold);border-radius:9px;margin-top:5px}.hint{font-size:10px;color:var(--muted);margin-top:5px}.upload-box{border:1.5px dashed #b9ccc1;background:#f8fbf8;border-radius:14px;padding:17px;text-align:center}.upload-box input{display:none}.upload-label{display:inline-block;color:var(--green);font-weight:800;cursor:pointer}.upload-symbol{display:block;font-size:25px;color:var(--green)}.preview-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}.preview-item{width:78px;height:78px;border-radius:11px;overflow:hidden;border:1px solid var(--border);position:relative}.preview-item img{width:100%;height:100%;object-fit:cover}.remove-image{position:absolute;top:3px;left:3px;border:0;border-radius:50%;width:22px;height:22px;background:white;color:#a22;font-weight:bold}.check-row{display:flex;align-items:flex-start;gap:8px;padding:8px 10px;background:#f8fbf8;border:1px solid var(--border);border-radius:10px;margin-top:7px}.check-row input{width:15px;height:15px;margin-top:3px;accent-color:var(--green);flex:0 0 auto}.check-row label{margin:0;font-weight:500;font-size:10px}.submit-btn{width:100%;margin-top:20px;background:var(--green);color:white;padding:13px;font-size:13px}.submit-btn:disabled{opacity:.6;cursor:not-allowed}.form-message{display:none;padding:12px 14px;border-radius:11px;margin-top:13px;font-size:11px}.form-message.success{display:block;color:#176143;background:#e6f5eb}.form-message.error{display:block;color:#963535;background:#fff0ef}.hidden{display:none!important}.honeypot{position:absolute;right:-9999px;width:1px;height:1px;overflow:hidden}
+.browse-tabs{display:flex;gap:8px;background:#e7eee8;border-radius:14px;padding:5px;max-width:450px;margin:0 auto 14px}.tab-btn{flex:1;border:0;background:transparent;color:#687b73;border-radius:10px;padding:10px;font-size:11px;font-weight:800}.tab-btn.active{background:white;color:var(--dark);box-shadow:0 4px 14px #102b2b0d}.browse-subtitle{text-align:center;color:var(--muted);font-size:11px;margin-bottom:20px}.browse-top-controls{max-width:900px;margin:0 auto 10px;display:grid;grid-template-columns:1fr 1fr;gap:9px;align-items:stretch}.browse-search-panel,.browse-date-panel{min-width:0;background:#fff;border:1px solid var(--border);border-radius:14px;padding:10px}.browse-panel-label{display:block;font-size:10px;font-weight:800;color:var(--dark);margin:0 0 7px}.browse-date-fields{display:grid;grid-template-columns:1fr 1fr;gap:7px}.browse-date-fields input{min-width:0;padding:10px 7px;font-size:10px}.browse-controls{max-width:900px;margin:0 auto 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.browse-controls #filterCategory{grid-column:1/-1}.report-list{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.empty-state{grid-column:1/-1;text-align:center;background:white;border:1px solid var(--border);border-radius:18px;padding:30px 18px;color:var(--muted);font-size:11px}.empty-state strong{display:block;color:var(--dark);font-size:15px;margin:7px 0}.report-card{background:white;border:1px solid var(--border);border-radius:17px;overflow:hidden;box-shadow:0 7px 22px #102b2b08}.report-card-media{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:#edf2ed}.report-card-media img{width:100%;height:170px;object-fit:cover}.report-card-body{padding:15px}.report-tag{display:inline-block;font-size:9px;padding:4px 8px;border-radius:18px;background:var(--mint);color:var(--green);margin-bottom:7px;font-weight:700}.report-card h3{margin:0 0 6px;color:var(--dark);font-size:15px}.report-card p{font-size:10px;color:var(--muted);margin:5px 0;white-space:pre-wrap;overflow-wrap:anywhere}.report-card .report-detail{color:#43564f;margin-top:8px}.report-contact{border-top:1px solid var(--border);margin-top:10px;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.report-contact span{font-size:10px;color:var(--dark);font-weight:700}.contact-link{display:inline-flex;text-decoration:none;background:var(--green);color:white;border-radius:9px;padding:7px 10px;font-size:10px;font-weight:800}.load-more{display:block;margin:20px auto 0}.no-results{grid-column:1/-1}
+@media(max-width:760px){.hero-inner{grid-template-columns:1fr;text-align:center;gap:10px;padding:40px 0}.hero-description{margin-right:auto;margin-left:auto}.hero .eyebrow{justify-content:center}.hero-actions{justify-content:center}.hero-art{min-height:190px}.art-circle{width:175px;height:175px}.art-symbol{width:112px;height:112px;font-size:40px;border-radius:32px}.choice-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:3px}}@media(max-width:520px){.nav{min-height:64px}.brand-name{font-size:20px}.brand-mark{width:38px;height:38px}.nav-btn{font-size:9px;padding:7px 9px}.form-grid{grid-template-columns:1fr}.field.full,.form-section-title{grid-column:1/-1}.form-top{align-items:flex-start;flex-direction:column}.browse-top-controls{grid-template-columns:1fr 1fr}.browse-controls,.report-list{grid-template-columns:1fr}.browse-controls #filterCategory{grid-column:1}.report-card-media img{height:145px}.private-note{white-space:normal}section{padding:48px 0}}
+
+/* Updated visual identity and report presentation */
+.art-circle{animation:atharPulse 4.8s ease-in-out infinite;position:relative}
+.art-circle:after{content:"";position:absolute;inset:-15px;border:1px solid rgba(216,174,104,.28);border-radius:50%;animation:atharRing 4.8s ease-in-out infinite}
+.art-symbol{animation:atharFloat 4.2s ease-in-out infinite;box-shadow:0 0 24px rgba(216,174,104,.28),0 20px 45px rgba(0,0,0,.22)}
+@keyframes atharPulse{0%,100%{box-shadow:0 0 0 25px rgba(255,255,255,.025),0 0 0 52px rgba(255,255,255,.02),0 0 30px rgba(216,174,104,.18)}50%{box-shadow:0 0 0 31px rgba(255,255,255,.045),0 0 0 65px rgba(255,255,255,.025),0 0 62px rgba(216,174,104,.42)}}
+@keyframes atharRing{0%,100%{transform:scale(.96);opacity:.35}50%{transform:scale(1.07);opacity:.9}}
+@keyframes atharFloat{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-10px) rotate(-4deg)}}
+.report-card-media{display:flex;justify-content:center;align-items:center;gap:8px;padding:14px;background:#edf2ed;flex-wrap:wrap}
+.report-card-media.single .image-open{width:min(100%,420px);height:260px}
+.report-card-media.multi .image-open{flex:1 1 calc(33.333% - 8px);max-width:calc(33.333% - 6px);height:175px}
+.image-open{display:block;border:0;padding:0;border-radius:13px;overflow:hidden;background:#e9efea;cursor:zoom-in;box-shadow:0 4px 14px rgba(16,43,43,.08)}
+.image-open img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.image-open:hover img{transform:scale(1.035)}
+.report-text-cover{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:26px 18px;background:#e9f5ef;color:#1c5146;position:relative;overflow:hidden}
+.report-text-cover:before,.report-text-cover:after{content:"";position:absolute;border:1px solid currentColor;border-radius:50%;opacity:.1;pointer-events:none}
+.report-text-cover:before{width:230px;height:230px}
+.report-text-cover:after{width:310px;height:310px}
+.announcement-kicker{position:relative;z-index:1;font-size:12px;font-weight:800;letter-spacing:.2px}
+.announcement-title{position:relative;z-index:1;font-size:clamp(19px,3vw,26px);font-weight:800;line-height:1.6;max-width:95%;overflow-wrap:anywhere}
+.report-card[data-theme="mint"] .report-text-cover{background:linear-gradient(145deg,#e9f6ef,#d5eee3);color:#1c5146}
+.report-card[data-theme="sand"] .report-text-cover{background:linear-gradient(145deg,#fbf2e3,#eddfc4);color:#674b20}
+.report-card[data-theme="blue"] .report-text-cover{background:linear-gradient(145deg,#edf4fb,#dbe8f4);color:#294764}
+.report-card[data-theme="night"] .report-text-cover{background:radial-gradient(circle at center,#285a50,#102b2b);color:#f5e3bd}
+.report-card[data-theme="rose"] .report-text-cover{background:linear-gradient(145deg,#fff1ef,#f3dedd);color:#784847}
+.report-card[data-theme="night"] .report-card-body{background:#173b36;color:#eff6f1}
+.report-card[data-theme="night"] .report-card-body h3,.report-card[data-theme="night"] .report-card-body p,.report-card[data-theme="night"] .report-contact span{color:#eff6f1}
+.report-card[data-theme="night"] .report-contact{border-color:#41645d}
+.report-card .report-location{direction:rtl}
+.report-contact .contact-link{direction:ltr;unicode-bidi:embed}
+.lightbox{position:fixed;inset:0;z-index:1000;background:rgba(5,16,15,.96);display:flex;align-items:center;justify-content:center;padding:18px}
+.lightbox.hidden{display:none!important}
+.lightbox-stage{width:min(100%,1000px);height:min(75vh,760px);display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:pan-y}
+.lightbox-stage img{max-width:100%;max-height:100%;object-fit:contain;transform-origin:center center;transition:transform .2s ease;user-select:none;-webkit-user-drag:none}
+.lightbox-close,.lightbox-nav{position:absolute;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.12);color:white;border-radius:50%;display:grid;place-items:center;width:46px;height:46px;font-size:26px;z-index:2}
+.lightbox-close{top:18px;right:18px}.lightbox-prev{left:18px}.lightbox-next{right:18px}
+.lightbox-toolbar{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16);padding:8px 12px;border-radius:30px;color:white;white-space:nowrap}
+.lightbox-toolbar button{border:0;border-radius:20px;padding:6px 11px;color:#173b36;background:#f7f2e8;font-weight:800}
+.lightbox-toolbar span{font-size:11px;min-width:48px;text-align:center}
+body.lightbox-open{overflow:hidden}
+@media(max-width:600px){.report-card-media.single .image-open{height:230px}.report-card-media.multi{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.report-card-media.multi .image-open{flex:0 0 74%;max-width:74%;height:190px}.lightbox{padding:8px}.lightbox-stage{height:72vh}.lightbox-prev{left:8px}.lightbox-next{right:8px}.lightbox-close{top:10px;right:10px}.lightbox-toolbar{bottom:12px;gap:6px;padding:6px 8px}.lightbox-toolbar button{padding:6px 8px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.art-circle,.art-circle:after,.art-symbol{animation:none!important}.image-open img{transition:none}}
+
+
+/* Added report completion and sharing controls */
+.management-contact{opacity:.48;font-size:10px;margin-top:5px;letter-spacing:.1px}
+.report-resolved{display:inline-flex;align-items:center;gap:7px;margin:9px 0 4px;padding:6px 12px;border-radius:999px;background:linear-gradient(135deg,#e2f5e9,#f1faf3);border:1px solid #c8e8d3;color:#176447;font-size:10px;font-weight:800;box-shadow:0 4px 12px rgba(23,100,71,.07)}
+.report-resolved .resolved-check{width:18px;height:18px;display:grid;place-items:center;background:#23845f;color:#fff;border-radius:50%;font-size:11px;line-height:1}
+.report-contact{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.report-contact .contact-link{direction:ltr;unicode-bidi:embed;font-weight:800}
+.report-share-button{position:relative;width:42px;height:42px;flex:0 0 42px;border:1px solid #e0ece4;background:#eef5f0;color:#23796b;border-radius:50%;padding:0;display:inline-grid;place-items:center;cursor:pointer;transition:background .18s ease,box-shadow .18s ease,transform .18s ease,border-color .18s ease}
+.report-share-button svg{width:19px;height:19px;display:block;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;transform:rotate(0deg)}
+.report-share-button:hover{background:#e2efe7;border-color:#c9dfd1;box-shadow:0 4px 12px rgba(35,121,107,.13);transform:translateY(-1px)}
+.report-share-button:active{transform:scale(.95)}
+.report-share-button:focus-visible{outline:3px solid rgba(35,121,107,.24);outline-offset:3px}
+.report-share-button::after{content:attr(data-tooltip);position:absolute;bottom:calc(100% + 9px);right:50%;transform:translate(50%,4px);padding:6px 9px;border-radius:7px;background:#234b43;color:#fff;font-size:10px;font-weight:700;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .16s ease,transform .16s ease;z-index:10}
+.report-share-button:hover::after,.report-share-button:focus-visible::after{opacity:1;visibility:visible;transform:translate(50%,0)}
+@media(max-width:420px){.report-contact{align-items:flex-start}.report-share-button{width:40px;height:40px;flex-basis:40px}}
+
+</style>
+</head>
+<body>
+<header class="site-header"><div class="container nav"><a class="brand" href="#home" id="brandHome"><span class="brand-mark">أ</span><span><span class="brand-name">أثَر</span><span class="brand-sub">للمفقودات والمعثورات</span></span></a><div class="nav-actions"><button class="nav-btn" type="button" id="navBrowse">تصفح البلاغات</button><button class="nav-btn" type="button" id="navReport">تقديم بلاغ</button></div></div></header>
+<main>
+<div class="page active" id="homePage">
+<section class="hero"><div class="container hero-inner"><div><div class="eyebrow">منصة مجتمعية للمساعدة</div><h1>ما فُقد قد يعود...<br><span>بأثرٍ طيب.</span></h1><p class="hero-description">ربما تبحث عن شيء فقدته، أو وجدت شيئًا ينتظر صاحبه. هنا نساعدك على إيصال الأمانات إلى أهلها.</p><div class="hero-actions"><button class="btn btn-gold" data-open-report="found" type="button">وجدت شيئًا</button><button class="btn btn-outline" data-open-report="lost" type="button">فقدت شيئًا</button><button class="btn btn-outline" data-open-page="browse" type="button">تصفح البلاغات</button></div></div><div class="hero-art" aria-hidden="true"><div class="art-circle"><div class="art-symbol">أثَر</div></div></div></div></section>
+<section><div class="container"><div class="section-heading"><div class="eyebrow" style="justify-content:center">كيف نساعدك؟</div><h2>اختر ما تريد القيام به</h2><p>خطوة بسيطة منك قد تكون سببًا في إعادة شيء ثمين إلى صاحبه.</p></div><div class="choice-grid"><button class="choice-card" type="button" data-open-report="found"><span class="choice-icon found-icon">✦</span><h3>وجدت شيئًا</h3><p>عثرت على ممتلكات وتريد مساعدة صاحبها في الوصول إليها.</p><span class="text-button">تقديم بلاغ عن موجودات ←</span></button><button class="choice-card" type="button" data-open-report="lost"><span class="choice-icon lost-icon">⌕</span><h3>فقدت شيئًا</h3><p>فقدت غرضًا أو وثيقة أو شيئًا مهمًا وتريد إبلاغ الآخرين عنه.</p><span class="text-button">تقديم بلاغ عن مفقودات ←</span></button></div></div></section>
+<section style="background:#f0f4ef"><div class="container"><div class="section-heading"><div class="eyebrow" style="justify-content:center">خطوات بسيطة</div><h2>كيف تعمل منصة أثَر؟</h2></div><div class="steps"><div class="step"><div class="step-number">١</div><h3>قدّم بلاغك</h3><p>اختر نوع البلاغ وأدخل وصف الشيء ومكانه.</p></div><div class="step"><div class="step-number">٢</div><h3>مراجعة البلاغ</h3><p>تراجع المنصة البلاغ قبل اعتماده ونشره.</p></div><div class="step"><div class="step-number">٣</div><h3>الوصول إلى صاحبه</h3><p>تساعد المعلومات المنشورة في إعادة المفقودات إلى أصحابها.</p></div></div></div></section>
+<footer class="site-footer"><div class="container"><strong>أثَر</strong><div>منصة أثر © - جميع الحقوق محفوظة</div><div class="management-contact">للتواصل مع إدارة المنصة 784083550</div></div></footer>
+</div>
+<div class="page" id="reportPage"><div class="inner-hero"><div class="container"><div class="inner-top"><button class="back-btn" type="button" data-back>← العودة</button><span style="font-size:10px;color:#d0dfd9">منصة أثَر</span></div><div class="inner-title"><div class="eyebrow">نموذج البلاغ</div><h1 id="reportPageTitle">تقديم بلاغ جديد</h1><p id="reportPageIntro">أدخل التفاصيل المتاحة لمساعدة الآخرين.</p></div></div></div>
+<div class="page-content"><div class="container"><div class="form-shell"><div class="form-top"><h2 id="formHeading">تفاصيل البلاغ</h2><span class="private-note">رقم التواصل مطلوب</span></div>
+<form id="reportForm" novalidate><div class="form-grid">
+<div class="field full"><label for="report_type">نوع البلاغ <span class="required">*</span></label><select id="report_type" name="report_type" required><option value="found">عثرت على شيء</option><option value="lost">فقدت شيئًا</option></select></div>
+<div class="field full"><label for="item_category">التصنيف العام <span class="required">*</span></label><select id="item_category" name="item_category" required><option value="">اختر التصنيف</option><option value="identity_docs">بطائق شخصية / جواز سفر</option><option value="money">نقود</option><option value="phone">هاتف</option><option value="vehicle_plate">لوحة سيارة</option><option value="motorcycle">دراجة نارية</option><option value="people">أشخاص</option><option value="bags">حقائب</option><option value="personal_property">ممتلكات وأغراض شخصية</option><option value="vehicles">مركبات</option><option value="other">أخرى</option></select></div>
+<div class="field full"><label for="item_detail">نوع الشيء أو اسمه <span style="color:var(--muted);font-weight:500">(اختياري)</span></label><input id="item_detail" name="item_detail" maxlength="180" placeholder=""></div>
+<div class="field full"><label for="description">وصف إضافي للبلاغ <span style="color:var(--muted);font-weight:500">(اختياري)</span></label><textarea id="description" name="description" maxlength="2000"></textarea><div class="hint">يمكنك إرسال البلاغ دون صور ودون كتابة وصف؛ ستراجعه الإدارة وتكمل نص الإعلان قبل النشر.</div></div>
+<div class="form-section-title" id="locationSectionHeading">عنوان العثور</div>
+<div class="field"><label for="governorate">المحافظة <span class="required">*</span></label><select id="governorate" name="governorate" required><option value="">اختر المحافظة</option></select></div>
+<div class="field"><label for="district">المديرية <span class="required">*</span></label><select id="district" name="district" required disabled><option value="">اختر المحافظة أولًا</option></select><div class="hint" id="districtHint">اختر المحافظة لتظهر مديرياتها.</div></div>
+<div class="field full"><label for="street_or_area">المنطقة أو الشارع <span class="required">*</span></label><input id="street_or_area" name="street_or_area" maxlength="150" required placeholder="الحي، القرية، الشارع أو أقرب معلم..."></div>
+<div class="field full"><label for="location_details">تفاصيل إضافية عن الموقع <span style="color:var(--muted);font-weight:500">(اختياري)</span></label><textarea id="location_details" name="location_details" maxlength="500" placeholder="وصف إضافي يساعد في الوصول إلى المكان..."></textarea></div>
+<div class="field full"><label for="event_date" id="dateLabel">تاريخ العثور</label><input id="event_date" name="event_date" type="date"><div class="hint">التاريخ اختياري، ولا يمكن اختيار تاريخ مستقبلي.</div></div>
+<div class="form-section-title">الصور وبيانات التواصل</div>
+<div class="field full"><label for="images">إرفاق صور <span style="color:var(--muted);font-weight:500">(اختياري)</span></label><div class="upload-box"><span class="upload-symbol">▧</span><label class="upload-label" for="images">اضغط لاختيار الصور</label><input id="images" name="images" type="file" accept="image/jpeg,image/png,image/webp" multiple><div id="previewList" class="preview-list"></div></div></div>
+<div class="field"><label for="contact_name">اسم صاحب البلاغ <span style="color:var(--muted);font-weight:500">(اختياري)</span></label><input id="contact_name" name="contact_name" maxlength="100" placeholder="اكتب اسمك إن رغبت"><div class="check-row"><input id="name_public" name="name_public" type="checkbox"><label for="name_public">أوافق على إظهار اسمي للزوار</label></div></div>
+<div class="field"><label for="contact_phone">رقم التواصل <span class="required">*</span></label><input id="contact_phone" name="contact_phone" type="tel" inputmode="tel" maxlength="30" placeholder="مثال: 7XXXXXXXX" autocomplete="tel" required></div>
+<div class="honeypot" aria-hidden="true"><label for="website">اترك هذا الحقل فارغًا</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+</div><button class="btn submit-btn" id="submitBtn" type="submit">إرسال البلاغ للمراجعة</button><div id="formMessage" class="form-message" role="status" aria-live="polite"></div></form>
+</div></div></div></div>
+<div class="page" id="browsePage"><div class="inner-hero"><div class="container"><div class="inner-top"><button class="back-btn" type="button" data-back>← العودة للرئيسية</button><span style="font-size:10px;color:#d0dfd9">أثَر للمفقودات والمعثورات</span></div><div class="inner-title"><div class="eyebrow">تصفح البلاغات</div><h1>قد يكون ما تبحث عنه هنا</h1><p>تصفح البلاغات التي راجعها المشرفون واعتمدوها للنشر.</p></div></div></div><div class="page-content"><div class="container"><div class="browse-tabs" role="tablist"><button class="tab-btn active" id="lostTab" type="button" data-browse-type="lost" role="tab" aria-selected="true">المفقودات</button><button class="tab-btn" id="foundTab" type="button" data-browse-type="found" role="tab" aria-selected="false">الموجودات</button></div><div class="browse-subtitle" id="browseSubtitle">بلاغات الأشياء التي أبلغ أصحابها عن فقدانها.</div><div class="browse-top-controls"><div class="browse-search-panel"><label class="browse-panel-label" for="searchInput">البحث</label><input id="searchInput" type="search" maxlength="100" placeholder="ابحث باسم الشيء أو تفاصيله..." aria-label="البحث في البلاغات"></div><div class="browse-date-panel"><span class="browse-panel-label">تصفية بالتاريخ</span><div class="browse-date-fields"><div><label for="fromDateInput">من تاريخ</label><input id="fromDateInput" type="date" aria-label="من تاريخ"></div><div><label for="toDateInput">إلى تاريخ</label><input id="toDateInput" type="date" aria-label="إلى تاريخ"></div></div></div></div><div class="browse-controls"><select id="filterCategory" aria-label="تصفية حسب التصنيف"><option value="">كل التصنيفات</option><option value="identity_docs">بطائق شخصية / جواز سفر</option><option value="money">نقود</option><option value="phone">هاتف</option><option value="vehicle_plate">لوحة سيارة</option><option value="motorcycle">دراجة نارية</option><option value="people">أشخاص</option><option value="bags">حقائب</option><option value="personal_property">ممتلكات وأغراض شخصية</option><option value="vehicles">مركبات</option><option value="other">أخرى</option></select><select id="filterGovernorate" aria-label="تصفية حسب المحافظة"><option value="">كل المحافظات</option></select><select id="filterDistrict" aria-label="تصفية حسب المديرية" disabled><option value="">كل المديريات</option></select></div><div id="reportList" class="report-list"><div class="empty-state"><strong>جارٍ تحميل البلاغات...</strong></div></div><button id="loadMoreBtn" class="btn btn-green load-more hidden" type="button">تحميل المزيد</button></div></div><footer class="site-footer"><div class="container"><strong>أثَر</strong><div>منصة أثر © - جميع الحقوق محفوظة</div><div class="management-contact">للتواصل مع إدارة المنصة 784083550</div></div></footer></div>
+</main>
+
+<div id="imageLightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="معاينة صور البلاغ">
+  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="إغلاق المعاينة">×</button>
+  <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="الصورة السابقة">‹</button>
+  <div class="lightbox-stage" id="lightboxStage"><img id="lightboxImage" alt="صورة مكبرة للبلاغ"></div>
+  <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="الصورة التالية">›</button>
+  <div class="lightbox-toolbar"><button type="button" id="zoomOut" aria-label="تصغير">−</button><span id="lightboxCounter">1 / 1</span><button type="button" id="zoomIn" aria-label="تكبير">+</button><button type="button" id="zoomReset">ملاءمة</button></div>
+</div>
+
+<script>
+"use strict";
+
+// This page uses only the public key; server-only credentials stay on the server.
+const SUPABASE_URL = "https://saerplubgttklgdekgrl.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_xE-pnc0sJUTuMMRzDK1UBQ_GxP0psjZ";
+const SUBMIT_ENDPOINT = `${SUPABASE_URL}/functions/v1/submit-report`;
+const BROWSE_ENDPOINT = `${SUPABASE_URL}/functions/v1/browse-reports`;
+
+// Anonymous active-visitor counter: one random ID per browser tab; no IP or identity is collected.
+const VISITOR_ENDPOINT = `${SUPABASE_URL}/functions/v1/track-visitor`;
+let atharVisitorId = null;
+function getAtharVisitorId() {
+  if (atharVisitorId) return atharVisitorId;
+  try {
+    const saved = sessionStorage.getItem("athar_active_visit_id");
+    if (saved && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(saved)) {
+      atharVisitorId = saved;
+      return saved;
+    }
+  } catch (_) {}
+  const bytes = new Uint8Array(16);
+  crypto.getRandomValues(bytes);
+  bytes[6] = (bytes[6] & 0x0f) | 0x40;
+  bytes[8] = (bytes[8] & 0x3f) | 0x80;
+  const hex = Array.from(bytes, value => value.toString(16).padStart(2, "0"));
+  const id = [hex.slice(0,4).join(""),hex.slice(4,6).join(""),hex.slice(6,8).join(""),hex.slice(8,10).join(""),hex.slice(10,16).join("")].join("-");
+  atharVisitorId = id;
+  try { sessionStorage.setItem("athar_active_visit_id", id); } catch (_) {}
+  return id;
+}
+async function sendAtharVisitorHeartbeat() {
+  if (document.visibilityState === "hidden") return;
+  try {
+    await fetch(VISITOR_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: SUPABASE_PUBLISHABLE_KEY },
+      body: JSON.stringify({ visitor_id: getAtharVisitorId() }),
+      cache: "no-store",
+      keepalive: true
+    });
+  } catch (_) {}
+}
+sendAtharVisitorHeartbeat();
+window.setInterval(sendAtharVisitorHeartbeat, 30000);
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") sendAtharVisitorHeartbeat();
+});
+
+
+const PUBLIC_SETTINGS_ENDPOINT = `${SUPABASE_URL}/functions/v1/public-site-settings`;
+
+const MAX_FILES = 3;
+const MAX_FILE_SIZE = 5 * 1024 * 1024;
+const MAX_TOTAL_SIZE = 12 * 1024 * 1024;
+const ALLOWED_TYPES = ["image/jpeg", "image/png", "image/webp"];
+const PAGE_SIZE = 12;
+const CATEGORY_LABELS = {
+  identity_docs: "بطائق شخصية / جواز سفر",
+  money: "نقود",
+  phone: "هاتف",
+  vehicle_plate: "لوحة سيارة",
+  motorcycle: "دراجة نارية",
+  people: "أشخاص",
+  bags: "حقائب",
+  personal_property: "ممتلكات وأغراض شخصية",
+  vehicles: "مركبات",
+  other: "أخرى"
+};
+
+const GOVERNORATE_DISTRICTS = {
+"أمانة العاصمة":["آزال","التحرير","الثورة","السبعين","الصافية","الوحدة","بني الحارث","شعوب","صنعاء القديمة","معين"],
+"عدن":["البريقة","التواهي","الشيخ عثمان","المعلا","المنصورة","خور مكسر","دار سعد","صيرة"],
+"أبين":["زنجبار","سباح","رصد","سرار","لودر","جيشان","مودية","الوضيع","خنفر","أحور","المحفد"],
+"البيضاء":["نعمان","ناطع","مسورة","الصومعة","الزاهر","ذي ناعم","الطفة","مكيراس","مدينة البيضاء","السوادية","ردمان","رداع","القريشية","ولد ربيع","العرش","صباح","الرياشية","الشرية","الملاجم"],
+"الحديدة":["الزهرة","اللحية","كمران","الصليف","المنيرة","القناوص","الزيدية","المغلاف","الضحى","باجل","الحجيلة","برع","المراوعة","الدريهمي","السخنة","المنصورية","بيت الفقيه","جبل رأس","حيس","الخوخة","الحوك","الميناء","الحالي","زبيد","الجراحي","التحيتا"],
+"الجوف":["خب والشعف","الحميدات","المطمة","الزاهر","الحزم","المتون","المصلوب","الغيل","الخلق","برط العنان","رجوزة","خراب المراشي"],
+"المحويت":["شبام كوكبان","الطويلة","الرجم","الخبت","ملحان","حفاش","خميس بني سعد","مدينة المحويت"],
+"المهرة":["الغيضة","المسيلة","حات","حصوين","حوف","سيحوت","شحن","قشن","منعر"],
+"تعز":["التعزية","جبل حبشي","حيفان","خدير","ذباب","سامع","شرعب الرونة","شرعب السلام","الشمايتين","صالة","صبر الموادم","الصلو","القاهرة","ماوية","المخاء","المسراخ","مشرعة وحدنان","المظفر","المعافر","مقبنة","المواسط","موزع","الوازعية"],
+"حجة":["وشحة","بكيل المير","حرض","ميدي","حيران","مستباء","كشر","الجميمة","كحلان الشرف","أفلح الشام","خيران المحرق","أسلم","عبس","كعيدنة","قفل شمر","أفلح اليمن","المفتاح","المحابشة","الشاهل","المغربة","كحلان عفار","شرس","مبين","وضرة","نجرة","مدينة حجة","بني العوام","قارة"],
+"حضرموت":["رماه","ثمود","القف","زمخ ومنوخ","حجر الصيعر","العبر","القطن","شبام","ساه","سيئون","تريم","السوم","الريدة وقصيعر","الديس","الشحر","غيل بن يمين","غيل باوزير","دوعن","وادي العين","رخية","عمد","الضليعة","يبعث","حجر","بروم ميفع","المكلا","حريضة"],
+"ذمار":["جبل الشرق","ضوران آنس","جهران","الحداء","عنس","مغرب عنس","عتمة","وصاب العالي","وصاب السافل","المنار","مدينة ذمار","ميفعة عنس"],
+"ريمة":["بلاد الطعام","السلفية","الجبين","مزهر","كسمة","الجعفرية"],
+"شبوة":["دهر","الطلح","جردان","عرماء","عسيلان","عين","بيحان","مرخة العليا","مرخة السفلى","نصاب","حطيب","الصعيد","عتق","حبان","الروضة","ميفعة","رضوم"],
+"صعدة":["باقم","قطابر","منبه","غمر","رازح","شداء","الظاهر","حيدان","ساقين","مجز","سحار","الصفراء","الحشوة","كتاف والبقع"],
+"صنعاء":["همدان","أرحب","نهم","بني حشيش","سنحان وبني بهلول","بلاد الروس","بني مطر","الحيمة الداخلية","الحيمة الخارجية","مناخة","صعفان","خولان","الطيال","بني ضبيان","بني جبر"],
+"الضالع":["دمت","قعطبة","جبن","الشعيب","الحصين","الضالع","جحاف","الأزارق","الحشاء"],
+"عمران":["حرف سفيان","حوث","العشة","قفلة عذر","شهارة","المدان","صوير","ظليمة حبور","السودة","خمر","ذيبين","خارف","ريدة","جبل عيال يزيد","عمران","مسور","ثلاء","عيال سريح","بني صريم"],
+"لحج":["الحد","يافع","المفلحي","يهر","حبيل جبر","حالمين","ردفان","الملاح","المسيمير","القبيطة","تبن","طور الباحة","المقاطرة","المضاربة والعارة","الحوطة"],
+"مأرب":["بدبدة","حريب القراميش","صرواح","مدغل الجدعان","مجزر","رغوان","مأرب","الجوبة","رحبة","حريب","ماهليه","العبدية","جبل مراد","مدينة مأرب"],
+"سقطرى":["حديبو","قلنسية وعبد الكوري"],
+"إب":["إب","الرضمة","السبرة","السدة","السياني","الشعر","الظهار","العدين","القفر","المخادر","المشنة","النادرة","بعدان","جبلة","حبيش","حزم العدين","ذي السفال","فرع العدين","مذيخرة","يريم"]
+};
+
+// DOM references
+const pages = {
+  home: document.getElementById("homePage"),
+  report: document.getElementById("reportPage"),
+  browse: document.getElementById("browsePage")
+};
+const form = document.getElementById("reportForm");
+const reportType = document.getElementById("report_type");
+const category = document.getElementById("item_category");
+const itemDetail = document.getElementById("item_detail");
+const contactPhone = document.getElementById("contact_phone");
+const governorateSelect = document.getElementById("governorate");
+const districtSelect = document.getElementById("district");
+const imageInput = document.getElementById("images");
+const previewList = document.getElementById("previewList");
+const submitBtn = document.getElementById("submitBtn");
+const messageBox = document.getElementById("formMessage");
+const filterCategory = document.getElementById("filterCategory");
+const filterGovernorate = document.getElementById("filterGovernorate");
+const filterDistrict = document.getElementById("filterDistrict");
+const reportList = document.getElementById("reportList");
+const loadMoreBtn = document.getElementById("loadMoreBtn");
+const searchInput = document.getElementById("searchInput");
+const fromDateInput = document.getElementById("fromDateInput");
+const toDateInput = document.getElementById("toDateInput");
+const imageLightbox = document.getElementById("imageLightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxCounter = document.getElementById("lightboxCounter");
+let currentCardTheme = "mint";
+let lightboxImages = [];
+let lightboxIndex = 0;
+let lightboxZoom = 1;
+let touchStartX = 0;
+
+// Page and browse state
+let selectedFiles = [];
+let currentBrowseType = "lost";
+let browsePage = 1;
+let browseTotal = 0;
+let browseRequestId = 0;
+let browseLoading = false;
+let searchTimer = null;
+
+function showMessage(message, type) {
+  messageBox.textContent = message;
+  messageBox.className = `form-message ${type}`;
+}
+
+function clearMessage() {
+  messageBox.textContent = "";
+  messageBox.className = "form-message";
+}
+
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function setPage(name, options = {}) {
+  Object.entries(pages).forEach(([key, page]) => {
+    page.classList.toggle("active", key === name);
+  });
+  if (name === "report" && options.type) {
+    reportType.value = options.type;
+    updateReportMode();
+    clearMessage();
+  }
+  if (name === "browse") loadReports(true);
+  if (options.push !== false) {
+    const hash = name === "home" ? "#home" : `#${name}`;
+    history.pushState({ page: name, type: options.type || null }, "", hash);
+  }
+  scrollToTop();
+}
+
+// Navigation
+ document.querySelectorAll("[data-open-report]").forEach(button => {
+  button.addEventListener("click", () => setPage("report", { type: button.dataset.openReport }));
+});
+document.querySelectorAll("[data-open-page]").forEach(button => {
+  button.addEventListener("click", () => setPage(button.dataset.openPage));
+});
+document.querySelectorAll("[data-back]").forEach(button => {
+  button.addEventListener("click", () => setPage("home"));
+});
+document.getElementById("navBrowse").addEventListener("click", () => setPage("browse"));
+document.getElementById("navReport").addEventListener("click", () => setPage("report", { type: "found" }));
+document.getElementById("brandHome").addEventListener("click", event => {
+  event.preventDefault();
+  setPage("home");
+});
+
+function updateReportMode() {
+  const isFound = reportType.value === "found";
+  document.getElementById("reportPageTitle").textContent = isFound ? "بلاغ عن موجودات" : "بلاغ عن مفقودات";
+  document.getElementById("reportPageIntro").textContent = isFound
+    ? "أدخل تفاصيل الشيء الذي عثرت عليه ومكان العثور عليه."
+    : "أدخل تفاصيل الشيء الذي فقدته ومكان فقدانه.";
+  document.getElementById("locationSectionHeading").textContent = isFound ? "عنوان العثور" : "عنوان الفقدان";
+  document.getElementById("dateLabel").textContent = isFound ? "تاريخ العثور" : "تاريخ الفقدان";
+  document.getElementById("formHeading").textContent = isFound ? "تفاصيل الموجودات" : "تفاصيل المفقودات";
+  submitBtn.textContent = isFound ? "إرسال بلاغ العثور للمراجعة" : "إرسال بلاغ الفقدان للمراجعة";
+}
+reportType.addEventListener("change", updateReportMode);
+
+function populateGovernorates(select, firstLabel) {
+  select.replaceChildren();
+  const first = document.createElement("option");
+  first.value = "";
+  first.textContent = firstLabel;
+  select.append(first);
+  Object.keys(GOVERNORATE_DISTRICTS).forEach(name => {
+    const option = document.createElement("option");
+    option.value = name;
+    option.textContent = name;
+    select.append(option);
+  });
+}
+
+function populateDistricts(governorate, select, firstLabel) {
+  select.replaceChildren();
+  const first = document.createElement("option");
+  first.value = "";
+  first.textContent = firstLabel;
+  select.append(first);
+  (GOVERNORATE_DISTRICTS[governorate] || []).forEach(name => {
+    const option = document.createElement("option");
+    option.value = name;
+    option.textContent = name;
+    select.append(option);
+  });
+  select.disabled = !governorate;
+}
+
+populateGovernorates(governorateSelect, "اختر المحافظة");
+populateGovernorates(filterGovernorate, "كل المحافظات");
+governorateSelect.addEventListener("change", () => {
+  populateDistricts(governorateSelect.value, districtSelect, "اختر المديرية");
+  document.getElementById("districtHint").textContent = governorateSelect.value
+    ? "اختر المديرية التابعة للمحافظة المحددة."
+    : "اختر المحافظة لتظهر مديرياتها.";
+});
+filterCategory.addEventListener("change", () => loadReports(true));
+filterGovernorate.addEventListener("change", () => {
+  populateDistricts(filterGovernorate.value, filterDistrict, "كل المديريات");
+  loadReports(true);
+});
+filterDistrict.addEventListener("change", () => loadReports(true));
+
+function normalizeDigits(value) {
+  const arabic = "٠١٢٣٤٥٦٧٨٩";
+  const persian = "۰۱۲۳۴۵۶۷۸۹";
+  return String(value).replace(/[٠-٩۰-۹]/g, digit => {
+    const arabicIndex = arabic.indexOf(digit);
+    if (arabicIndex >= 0) return String(arabicIndex);
+    const persianIndex = persian.indexOf(digit);
+    return persianIndex >= 0 ? String(persianIndex) : digit;
+  });
+}
+
+function validatePhone(value) {
+  const phone = normalizeDigits(value).trim();
+  const digits = phone.replace(/\D/g, "");
+  return /^[+0-9()\s-]{7,30}$/.test(phone) && digits.length >= 7 && digits.length <= 15;
+}
+
+function localToday() {
+  const now = new Date();
+  const local = new Date(now.getTime() - now.getTimezoneOffset() * 60000);
+  return local.toISOString().slice(0, 10);
+}
+
+function syncFiles() {
+  try {
+    const transfer = new DataTransfer();
+    selectedFiles.forEach(file => transfer.items.add(file));
+    imageInput.files = transfer.files;
+  } catch (error) {
+    // Older mobile browsers may not allow assigning FileList; the separate array
+    // is still used for validation and previews, so the form stays usable.
+  }
+}
+
+function renderPreviews() {
+  previewList.replaceChildren();
+  selectedFiles.forEach(file => {
+    const reader = new FileReader();
+    reader.onload = event => {
+      const wrapper = document.createElement("div");
+      wrapper.className = "preview-item";
+      const image = document.createElement("img");
+      image.src = event.target.result;
+      image.alt = "معاينة الصورة المرفقة";
+      const remove = document.createElement("button");
+      remove.type = "button";
+      remove.className = "remove-image";
+      remove.textContent = "×";
+      remove.setAttribute("aria-label", "إزالة الصورة");
+      remove.addEventListener("click", () => {
+        selectedFiles = selectedFiles.filter(item => item !== file);
+        syncFiles();
+        renderPreviews();
+      });
+      wrapper.append(image, remove);
+      previewList.append(wrapper);
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+imageInput.addEventListener("change", () => {
+  clearMessage();
+  const incoming = Array.from(imageInput.files || []);
+  const known = new Set(selectedFiles.map(file => `${file.name}:${file.size}:${file.lastModified}`));
+  const newFiles = incoming.filter(file => !known.has(`${file.name}:${file.size}:${file.lastModified}`));
+  const combined = [...selectedFiles, ...newFiles];
+
+  if (combined.length > MAX_FILES) {
+    showMessage("يمكن إرفاق 3 صور كحد أقصى.", "error");
+    syncFiles();
+    return;
+  }
+  if (combined.some(file => !ALLOWED_TYPES.includes(file.type))) {
+    showMessage("نوع صورة غير مدعوم. استخدم JPG أو PNG أو WebP.", "error");
+    syncFiles();
+    return;
+  }
+  if (combined.some(file => file.size > MAX_FILE_SIZE) ||
+      combined.reduce((sum, file) => sum + file.size, 0) > MAX_TOTAL_SIZE) {
+    showMessage("حجم الصور يتجاوز الحد المسموح.", "error");
+    syncFiles();
+    return;
+  }
+  selectedFiles = combined;
+  syncFiles();
+  renderPreviews();
+});
+
+function errorMessageFor(code, status) {
+  const errors = {
+    invalid_report_type: "نوع البلاغ غير صحيح. اختر بلاغ العثور أو الفقدان.",
+    invalid_item_category: "يرجى اختيار التصنيف من القائمة.",
+    missing_or_invalid_fields: "بعض البيانات المدخلة غير صحيحة. راجع الحقول المطلوبة.",
+    required_fields_missing: "يرجى استكمال الحقول المطلوبة.",
+    invalid_contact_phone: "رقم التواصل غير صحيح. أدخل رقمًا من 7 إلى 15 رقمًا.",
+    invalid_event_date: "تاريخ البلاغ غير صحيح. راجع التاريخ المختار.",
+    other_category_required: "يرجى كتابة نوع الشيء أو اسمه.",
+    report_content_required: "أضف وصفًا نصيًا أو صورة واحدة على الأقل للبلاغ.",
+    invalid_images: "تعذر قبول الصور المرفقة. اختر صورًا بصيغة JPG أو PNG أو WebP.",
+    unsupported_image_or_size: "إحدى الصور غير مدعومة أو تتجاوز 5 ميغابايت.",
+    images_total_too_large: "مجموع أحجام الصور يتجاوز 12 ميغابايت.",
+    submission_rate_limit_reached: "وصلت إلى الحد المؤقت لإرسال البلاغات. حاول لاحقًا.",
+    private_storage_unavailable: "خدمة الصور غير جاهزة حاليًا. حاول لاحقًا.",
+    private_storage_configuration_failed: "تعذر إعداد مساحة الصور بأمان. يرجى المحاولة لاحقًا.",
+    submission_temporarily_unavailable: "خدمة استقبال البلاغات غير متاحة مؤقتًا.",
+    report_save_failed: "تعذر حفظ البلاغ حاليًا. حاول مرة أخرى.",
+    image_processing_failed: "تعذر معالجة الصور المرفقة. جرّب صورًا أخرى أو أرسل البلاغ دون صور.",
+    server_not_configured: "خدمة استقبال البلاغات تحتاج إلى إعداد من الإدارة. حاول لاحقًا."
+  };
+  if (errors[code]) return errors[code];
+  if (status === 413) return "حجم الصور أكبر من المسموح.";
+  if (status === 429) return "وصلت إلى الحد المؤقت لإرسال البلاغات. حاول لاحقًا.";
+  if (status === 503) return "الخدمة غير متاحة مؤقتًا. حاول مرة أخرى.";
+  return "تعذر إرسال البلاغ. تحقق من البيانات وحاول مرة أخرى.";
+}
+
+form.addEventListener("submit", async event => {
+  event.preventDefault();
+  clearMessage();
+
+  if (!reportType.value || !["found", "lost"].includes(reportType.value)) {
+    showMessage("اختر نوع البلاغ.", "error");
+    reportType.focus();
+    return;
+  }
+  if (!Object.prototype.hasOwnProperty.call(CATEGORY_LABELS, category.value)) {
+    showMessage("يرجى اختيار التصنيف العام.", "error");
+    category.focus();
+    return;
+  }
+  if (!governorateSelect.value) {
+    showMessage("يرجى اختيار المحافظة.", "error");
+    governorateSelect.focus();
+    return;
+  }
+  if (!districtSelect.value) {
+    showMessage("يرجى اختيار المديرية.", "error");
+    districtSelect.focus();
+    return;
+  }
+  if (!document.getElementById("street_or_area").value.trim()) {
+    showMessage("يرجى كتابة المنطقة أو الشارع.", "error");
+    document.getElementById("street_or_area").focus();
+    return;
+  }
+  if (!validatePhone(contactPhone.value)) {
+    showMessage("أدخل رقم تواصل صحيحًا من 7 إلى 15 رقمًا.", "error");
+    contactPhone.focus();
+    return;
+  }
+
+  const dateValue = document.getElementById("event_date").value;
+  if (dateValue && dateValue > localToday()) {
+    showMessage("لا يمكن اختيار تاريخ مستقبلي.", "error");
+    return;
+  }
+  const totalBytes = selectedFiles.reduce((sum, file) => sum + file.size, 0);
+  if (selectedFiles.length > MAX_FILES ||
+      selectedFiles.some(file => file.size > MAX_FILE_SIZE || !ALLOWED_TYPES.includes(file.type)) ||
+      totalBytes > MAX_TOTAL_SIZE) {
+    showMessage("راجع عدد الصور وأحجامها وصيغها.", "error");
+    return;
+  }
+
+  submitBtn.disabled = true;
+  submitBtn.textContent = "جارٍ إرسال البلاغ...";
+
+  try {
+    const data = new FormData(form);
+    // لا نرسل حقل الصور الفارغ الذي قد يضيفه المتصفح تلقائيًا.
+    // نضيف الصور المختارة فعلًا فقط؛ وإذا لم يختر الزائر صورة يبقى الحقل غائبًا.
+    data.delete("images");
+    selectedFiles.forEach(file => data.append("images", file, file.name));
+    const cleanItemDetail = itemDetail.value.trim();
+    const title = cleanItemDetail.slice(0, 120) || CATEGORY_LABELS[category.value] || "بلاغ";
+    data.set("title", title);
+    data.set("item_detail", cleanItemDetail);
+    data.set("contact_phone", normalizeDigits(contactPhone.value.trim()));
+    data.set("name_public", document.getElementById("name_public").checked ? "true" : "false");
+
+    // Do not set Content-Type manually: the browser must generate the multipart boundary.
+    const response = await fetch(SUBMIT_ENDPOINT, {
+      method: "POST",
+      headers: { apikey: SUPABASE_PUBLISHABLE_KEY },
+      body: data
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok || result.ok === false) {
+      throw new Error(errorMessageFor(result.error, response.status));
+    }
+
+    showMessage(result.message || "تم استلام البلاغ وسيظهر بعد مراجعته واعتماده.", "success");
+    form.reset();
+    selectedFiles = [];
+    imageInput.value = "";
+    syncFiles();
+    previewList.replaceChildren();
+    populateDistricts("", districtSelect, "اختر المحافظة أولًا");
+    updateReportMode();
+  } catch (error) {
+    showMessage(error instanceof Error ? error.message : "حدث خطأ في الاتصال. تحقق من الإنترنت وحاول مرة أخرى.", "error");
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = reportType.value === "found"
+      ? "إرسال بلاغ العثور للمراجعة"
+      : "إرسال بلاغ الفقدان للمراجعة";
+  }
+});
+
+async function shareReportDetails(report) {
+  const type = report.report_type === "found" ? "بلاغ العثور" : "بلاغ فقدان";
+  const title = report.title || report.item_detail || CATEGORY_LABELS[report.item_category] || "بلاغ";
+  const lines = [
+    "منصة أثَر — " + type,
+    "العنوان: " + title,
+    "التصنيف: " + (CATEGORY_LABELS[report.item_category] || "غير محدد"),
+  ];
+  if (report.item_detail) lines.push("نوع الشيء أو اسمه: " + report.item_detail);
+  if (report.description) lines.push("التفاصيل: " + report.description);
+  const locationParts = [report.governorate, report.district, report.street_or_area, report.location_details].filter(Boolean);
+  if (locationParts.length) lines.push("الموقع: " + locationParts.join(" - "));
+  if (report.event_date) lines.push("تاريخ البلاغ: " + report.event_date);
+  if (report.contact_name) lines.push("صاحب البلاغ: " + report.contact_name);
+  if (report.contact_phone) lines.push("رقم التواصل: " + report.contact_phone);
+  if (Array.isArray(report.images) && report.images.length) lines.push("صور البلاغ:\n" + report.images.join("\n"));
+  if (report.is_resolved) lines.push("الحالة: تم العثور على الشيء أو الوصول إلى صاحبه.");
+  const platformUrl = window.location.origin + window.location.pathname;
+  const shareText = lines.join("\n") + "\nرابط منصة أثَر: " + platformUrl;
+  try {
+    if (navigator.share) {
+      await navigator.share({ title: "منصة أثَر — " + title, text: lines.join("\n"), url: platformUrl });
+      return;
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(shareText);
+      alert("تم نسخ تفاصيل البلاغ ورابط منصة أثَر للمشاركة.");
+      return;
+    }
+    const field = document.createElement("textarea");
+    field.value = shareText;
+    field.style.position = "fixed";
+    field.style.opacity = "0";
+    document.body.append(field);
+    field.select();
+    const copied = document.execCommand("copy");
+    field.remove();
+    if (!copied) throw new Error("copy_failed");
+    alert("تم نسخ تفاصيل البلاغ ورابط منصة أثَر للمشاركة.");
+  } catch (error) {
+    if (error && error.name === "AbortError") return;
+    alert("تعذرت المشاركة التلقائية. حاول مرة أخرى أو انسخ تفاصيل البلاغ يدويًا.");
+  }
+}
+
+function makeText(tag, className, text) {
+  const element = document.createElement(tag);
+  if (className) element.className = className;
+  if (text !== undefined) element.textContent = text;
+  return element;
+}
+
+function renderReports(reports, append = false) {
+  if (!append) reportList.replaceChildren();
+  if (!reports.length && !append) {
+    const empty = makeText("div", "empty-state");
+    empty.append(
+      makeText("strong", "", "لا توجد بلاغات معتمدة مطابقة"),
+      document.createTextNode("جرّب تغيير كلمات البحث أو المحافظة.")
+    );
+    reportList.append(empty);
+    return;
+  }
+
+  reports.forEach(report => {
+    const card = makeText("article", "report-card");
+    card.dataset.theme = currentCardTheme;
+    const images = Array.isArray(report.images) ? report.images.slice(0, 3) : [];
+    const reportTitle = report.title || report.item_detail || CATEGORY_LABELS[report.item_category] || "بلاغ";
+
+    if (images.length) {
+      const media = makeText("div", "report-card-media " + (images.length === 1 ? "single" : "multi"));
+      images.forEach((url, index) => {
+        const button = makeText("button", "image-open");
+        button.type = "button";
+        button.setAttribute("aria-label", "تكبير صورة البلاغ " + (index + 1));
+        const image = document.createElement("img");
+        image.src = url;
+        image.alt = "صورة البلاغ " + (index + 1);
+        image.loading = "lazy";
+        image.referrerPolicy = "no-referrer";
+        button.append(image);
+        button.addEventListener("click", () => openLightbox(images, index));
+        media.append(button);
+      });
+      card.append(media);
+    } else {
+      const cover = makeText("div", "report-text-cover");
+      cover.append(makeText("span", "announcement-kicker", report.report_type === "found" ? "إعلان العثور على" : "إعلان فقدان"));
+      cover.append(makeText("strong", "announcement-title", reportTitle));
+      card.append(cover);
+    }
+
+    const body = makeText("div", "report-card-body");
+    body.append(makeText("span", "report-tag", report.report_type === "found" ? "موجودات" : "مفقودات"));
+    if (CATEGORY_LABELS[report.item_category]) {
+      body.append(makeText("span", "report-tag", CATEGORY_LABELS[report.item_category]));
+    }
+    if (images.length) body.append(makeText("h3", "", reportTitle));
+    const detail = [report.item_detail, report.description].filter(Boolean).join(" — ");
+    if (detail) body.append(makeText("p", "report-detail", detail));
+    const locationParts = [report.governorate, report.district, report.street_or_area].filter(Boolean);
+    const location = "الموقع: " + (locationParts.length ? locationParts.join(" - ") : "غير محدد");
+    body.append(makeText("p", "report-location", location));
+    if (report.location_details) body.append(makeText("p", "", report.location_details));
+    if (report.event_date) body.append(makeText("p", "", "تاريخ البلاغ: " + report.event_date));
+    if (report.contact_name) body.append(makeText("p", "", "صاحب البلاغ: " + report.contact_name));
+    if (report.is_resolved) {
+      const resolved = makeText("div", "report-resolved");
+      resolved.append(makeText("span", "resolved-check", "✓"), makeText("span", "", "تم"));
+      body.append(resolved);
+    }
+
+    if (report.contact_phone) {
+      const contact = makeText("div", "report-contact");
+      const phoneGroup = makeText("div", "");
+      phoneGroup.append(makeText("span", "", "رقم التواصل"));
+      const link = document.createElement("a");
+      link.className = "contact-link";
+      link.href = "tel:" + report.contact_phone;
+      link.setAttribute("aria-label", "الاتصال بصاحب البلاغ على الرقم " + report.contact_phone);
+      link.textContent = report.contact_phone;
+      phoneGroup.append(link);
+      contact.append(phoneGroup);
+      const shareButton = makeText("button", "report-share-button");
+      shareButton.type = "button";
+      shareButton.title = "مشاركة البلاغ";
+      shareButton.dataset.tooltip = "مشاركة البلاغ";
+      shareButton.setAttribute("aria-label", "مشاركة البلاغ");
+      shareButton.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.5 2.5 10.8 13.2"/><path d="m21.5 2.5-6.8 19-3.9-8.3-8.3-3.9 19-6.8Z"/></svg>`;
+      shareButton.addEventListener("click", () => shareReportDetails(report));
+      contact.append(shareButton);
+      body.append(contact);
+    }
+    card.append(body);
+    reportList.append(card);
+  });
+}
+
+function setLightboxZoom(value) {
+  lightboxZoom = Math.max(0.6, Math.min(3, value));
+  lightboxImage.style.transform = "scale(" + lightboxZoom + ")";
+}
+function updateLightbox() {
+  if (!lightboxImages.length) return;
+  lightboxImage.src = lightboxImages[lightboxIndex];
+  lightboxCounter.textContent = (lightboxIndex + 1) + " / " + lightboxImages.length;
+  const multiple = lightboxImages.length > 1;
+  document.getElementById("lightboxPrev").classList.toggle("hidden", !multiple);
+  document.getElementById("lightboxNext").classList.toggle("hidden", !multiple);
+  setLightboxZoom(1);
+}
+function openLightbox(images, index) {
+  lightboxImages = images.slice(0, 3);
+  lightboxIndex = Math.max(0, Math.min(index, lightboxImages.length - 1));
+  updateLightbox();
+  imageLightbox.classList.remove("hidden");
+  document.body.classList.add("lightbox-open");
+  document.getElementById("lightboxClose").focus();
+}
+function closeLightbox() {
+  imageLightbox.classList.add("hidden");
+  document.body.classList.remove("lightbox-open");
+  lightboxImage.removeAttribute("src");
+  lightboxImages = [];
+}
+function moveLightbox(delta) {
+  if (!lightboxImages.length) return;
+  lightboxIndex = (lightboxIndex + delta + lightboxImages.length) % lightboxImages.length;
+  updateLightbox();
+}
+function loadCardTheme() {
+  fetch(PUBLIC_SETTINGS_ENDPOINT, { method: "GET", headers: { apikey: SUPABASE_PUBLISHABLE_KEY } })
+    .then(response => response.ok ? response.json() : null)
+    .then(result => {
+      if (!result || !["mint", "sand", "blue", "night", "rose"].includes(result.card_theme)) return;
+      currentCardTheme = result.card_theme;
+      document.querySelectorAll(".report-card").forEach(card => { card.dataset.theme = currentCardTheme; });
+    })
+    .catch(() => {});
+}
+
+document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+document.getElementById("lightboxPrev").addEventListener("click", () => moveLightbox(-1));
+document.getElementById("lightboxNext").addEventListener("click", () => moveLightbox(1));
+document.getElementById("zoomIn").addEventListener("click", () => setLightboxZoom(lightboxZoom + 0.25));
+document.getElementById("zoomOut").addEventListener("click", () => setLightboxZoom(lightboxZoom - 0.25));
+document.getElementById("zoomReset").addEventListener("click", () => setLightboxZoom(1));
+imageLightbox.addEventListener("click", event => { if (event.target === imageLightbox) closeLightbox(); });
+document.addEventListener("keydown", event => {
+  if (imageLightbox.classList.contains("hidden")) return;
+  if (event.key === "Escape") closeLightbox();
+  if (event.key === "ArrowLeft") moveLightbox(1);
+  if (event.key === "ArrowRight") moveLightbox(-1);
+});
+const lightboxStage = document.getElementById("lightboxStage");
+lightboxStage.addEventListener("touchstart", event => { touchStartX = event.changedTouches[0].screenX; }, { passive: true });
+lightboxStage.addEventListener("touchend", event => {
+  const delta = event.changedTouches[0].screenX - touchStartX;
+  if (Math.abs(delta) > 55 && lightboxImages.length > 1) moveLightbox(delta < 0 ? 1 : -1);
+}, { passive: true });
+
+async function loadReports(reset = false) {
+  if (browseLoading && !reset) return;
+  if (reset) {
+    browsePage = 1;
+    browseTotal = 0;
+    browseRequestId += 1;
+    browseLoading = false;
+    loadMoreBtn.classList.add("hidden");
+  }
+  const requestId = browseRequestId;
+  browseLoading = true;
+  if (reset) reportList.replaceChildren(makeText("div", "empty-state", "جارٍ تحميل البلاغات..."));
+  loadMoreBtn.disabled = true;
+  loadMoreBtn.textContent = "جارٍ التحميل...";
+
+  try {
+    const params = new URLSearchParams({
+      type: currentBrowseType,
+      page: String(browsePage),
+      page_size: String(PAGE_SIZE)
+    });
+    if (filterCategory.value) params.set("category", filterCategory.value);
+    if (filterGovernorate.value) params.set("governorate", filterGovernorate.value);
+    if (filterDistrict.value) params.set("district", filterDistrict.value);
+    if (fromDateInput.value) params.set("from_date", fromDateInput.value);
+    if (toDateInput.value) params.set("to_date", toDateInput.value);
+    const query = searchInput.value.trim();
+    if (query) params.set("q", query);
+
+    const response = await fetch(`${BROWSE_ENDPOINT}?${params.toString()}`, {
+      method: "GET",
+      headers: { apikey: SUPABASE_PUBLISHABLE_KEY }
+    });
+    const result = await response.json().catch(() => ({}));
+    if (requestId !== browseRequestId) return;
+    if (!response.ok || !result.ok) throw new Error("تعذر تحميل البلاغات حاليًا.");
+
+    browseTotal = Number(result.total) || 0;
+    renderReports(Array.isArray(result.reports) ? result.reports : [], !reset);
+    const shown = Math.min(browsePage * PAGE_SIZE, browseTotal);
+    loadMoreBtn.classList.toggle("hidden", shown >= browseTotal || browseTotal === 0);
+    if (shown < browseTotal) loadMoreBtn.textContent = "تحميل المزيد";
+  } catch (error) {
+    if (requestId !== browseRequestId) return;
+    if (reset) {
+      reportList.replaceChildren();
+      const empty = makeText("div", "empty-state");
+      empty.append(
+        makeText("strong", "", "تعذر تحميل البلاغات"),
+        document.createTextNode(error instanceof Error ? error.message : "تحقق من الاتصال وحاول مرة أخرى.")
+      );
+      reportList.append(empty);
+    }
+    loadMoreBtn.classList.add("hidden");
+  } finally {
+    if (requestId === browseRequestId) {
+      browseLoading = false;
+      loadMoreBtn.disabled = false;
+      if (!loadMoreBtn.classList.contains("hidden")) loadMoreBtn.textContent = "تحميل المزيد";
+    }
+  }
+}
+
+document.querySelectorAll("[data-browse-type]").forEach(button => {
+  button.addEventListener("click", () => {
+    currentBrowseType = button.dataset.browseType;
+    document.querySelectorAll("[data-browse-type]").forEach(tab => {
+      const active = tab.dataset.browseType === currentBrowseType;
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+    document.getElementById("browseSubtitle").textContent = currentBrowseType === "found"
+      ? "أحدث البلاغات عن الأشياء التي عثر عليها أصحاب البلاغات."
+      : "بلاغات الأشياء التي أبلغ أصحابها عن فقدانها.";
+    loadReports(true);
+  });
+});
+
+searchInput.addEventListener("input", () => {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(() => loadReports(true), 350);
+});
+fromDateInput.addEventListener("change", () => {
+  toDateInput.min = fromDateInput.value || "";
+  if (toDateInput.value && fromDateInput.value && toDateInput.value < fromDateInput.value) toDateInput.value = "";
+  loadReports(true);
+});
+toDateInput.addEventListener("change", () => {
+  fromDateInput.max = toDateInput.value || "";
+  if (fromDateInput.value && toDateInput.value && fromDateInput.value > toDateInput.value) fromDateInput.value = "";
+  loadReports(true);
+});
+loadMoreBtn.addEventListener("click", () => {
+  if (browseLoading) return;
+  browsePage += 1;
+  loadReports(false);
+});
+
+window.addEventListener("popstate", event => {
+  const name = event.state && event.state.page;
+  setPage(pages[name] ? name : "home", {
+    push: false,
+    type: event.state && event.state.type
+  });
+});
+
+updateReportMode();
+loadCardTheme();
+</script>
+</body>
+</html>
